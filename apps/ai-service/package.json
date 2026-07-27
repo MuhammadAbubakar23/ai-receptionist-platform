@@ -1,0 +1,7 @@
+{
+  "name": "ai-service",
+  "private": true,
+  "scripts": {
+    "dev": ".venv\\Scripts\\python -m uvicorn main:app --reload --port 8001"
+  }
+}
